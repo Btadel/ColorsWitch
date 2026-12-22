@@ -1,5 +1,7 @@
 # Colors Witch
 
+[![Build](https://github.com/Btadel/ColorsWitch/actions/workflows/build.yml/badge.svg)](https://github.com/Btadel/ColorsWitch/actions/workflows/build.yml)
+
 Jeu d'arcade en Java/JavaFX inspiré du genre « color switch » : une petite sorcière monte en sautant et ne peut traverser que les obstacles de sa couleur.
 
 ## Gameplay
